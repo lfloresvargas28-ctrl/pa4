@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color1: rgba(68, 46, 46, 0.892);
+    --color2: rgba(75, 41, 41, 0.742);
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#contenedor{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+    align-items: center;
+    margin: auto;
+    /* border: 1px solid black; */
+}
+#menu{
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 10;
+    width: 100%;
+}
+header{
+    margin: 0 30px 30px 30px;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    font-size: 5em;
+}
+h1 a{
+    text-decoration: none;
+    color: var(--color1)
+}
+h1 a:hover{
+    filter: grayscale(70%);
+}
+nav{
+    position: sticky;
+    z-index: 5;
+    top: 100px;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* border: 1px solid black; */
+}
+nav ul li{
+    list-style-type: none;
+    padding: 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: orange;
+}
+.videos{
+    border-bottom: solid 2px red;
+}
+nav ul li a:hover{
+    filter: grayscale(70%)
+}
+section{
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    /* border: 1px solid black; */
+}
+section > .segundo, .tercero{
+    width: 70%;
+    margin: 50px auto;
+    color: var(--color2);
+}
+.primero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* border: solid 1px black; */
+}
+.primero p{
+    color: var(--color2);
+}
+.primero h3{
+    margin: 30px;
+    justify-content: center;
+}
+.segundo p, .tercero p{
+    width: 95%;
+    margin: 10px auto;
+    font-size: 10px;
+    /* border: 1px solid black; */
+}
+.video-responsive{
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    box-shadow: 10px 10px 10px black;
+}
+.video-responsive iframe{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 70px;
+}
+footer a{
+    transform: scale(1.3);
+    margin: 13px;
+    padding: 3px;
+    color: white;
+    background-color: black;
+    border-radius: 50%;
+}
+footer a:hover{
+    transform:scale(1.5)
+}

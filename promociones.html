@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones</title>
+    <link rel="stylesheet" href="estilosultimo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="icon" href="imagenes/favicon.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.all.min.js"></script>
+</head>
+<body>
+    <audio autoplay src="audio/Kids.mp3"></audio>
+    <div id="contenedor">
+        <div id="menu">
+            <header>
+                <h1><a href="index.html">Nike</a></h1>
+            </header>
+            <nav>
+                <ul>
+                    <li class="inicio"><a href="index.html"><i class="fa-regular fa-heart"></i>Inicio</a></li>
+                    <li class="nosotros"><a href="nosotros.html"><i class="fa-solid fa-user-group"></i>Nosotros</a></li>
+                    <li class="blog"><a href="blog.html"><i class="fa-solid fa-pencil"></i>Blog</a></li>
+                    <li class="galeria"><a href="galeria.html"><i class="fa-solid fa-image"></i>Galeria</a></li>
+                    <li class="videos"><a href="videos.html"><i class="fa-solid fa-video"></i>Videos</a></li>
+                    <li class="promociones" style="border-bottom: 2px solid red;"><a href="promociones.html"><i class="fa-solid fa-gift"></i>Promociones</a></li>
+                    <li class="combos"><a href="combos.html"><i class="fa-solid fa-burger"></i>Combos</a></li>
+                    <li class="contactos"><a href="contactos.html"><i class="fa-solid fa-id-card"></i>Contactos</a></li>
+                </ul>
+            </nav>
+        </div>
+        <section>
+            <h2><i class="fa-brands fa-web-awesome"></i> Promociones esclusivas</h2>
+            <p>El mejor precio para ti. Valido mostrando esta pantalla en caja</p>
+            <div class="promocion">
+                <h3>¡2x1 en Polos!</h3>
+                <p>Disfruta el verano con esta promoción</p>
+                <input type="button" id="BotonVentana" value="Reclamar Cupón">
+            </div>
+        </section>
+        <footer>
+            <div class="as">
+            <a target="_blank" href="https://x.com/Nike"> <i class="fa-brands fa-x-twitter"></i></a>
+            <a target="_blank" href="https://www.facebook.com/nike"> <i class="fa-brands fa-facebook"></i></a>
+            <a target="_blank" href="https://www.instagram.com/nike/"> <i class="fa-brands fa-instagram"></i></a>
+            <a target="_blank" href="https://www.tiktok.com/@nike"> <i class="fa-brands fa-tiktok"></i></a>
+            </div> 
+        </footer>
+    </div>
+    <script>
+       $(document).ready(function() {
+            $('#BotonVentana').on('click', function() {
+                Swal.fire({
+                    title: 'Cupón activado',
+                    text: 'Muestra el código en caja: NIKE-NFJH2026',
+                    icon: 'success',
+                    confirmButtonText: 'OK'
+                });
+            });
+        });
+
+    </script>
+</body>
+</html>
